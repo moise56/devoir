@@ -1,0 +1,12 @@
+body{
+    background-color: #dcdcdc;
+    font-family: Arial;
+}
+h1{
+    text-align: center;
+    color: darkblue;
+}
+p{
+    text-align: center;
+    font-size: 20px;
+}
